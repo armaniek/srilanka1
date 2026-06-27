@@ -1,0 +1,332 @@
+
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <title>Djoser-Stijl Rondreis: Sri Lanka & Malediven</title>
+    <style>
+        @page {
+            size: A4;
+            margin: 15mm 12mm;
+            background-color: #ffffff;
+            @bottom-right {
+                content: "Djoser-Stijl Rondreis • " counter(page);
+                font-family: 'Arial', sans-serif;
+                font-size: 8pt;
+                color: #ff6600;
+                font-weight: bold;
+            }
+        }
+        
+        *, *::before, *::after {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', 'Helvetica Neue', sans-serif;
+            color: #333333;
+            line-height: 1.5;
+            font-size: 10pt;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Djoser Brand Header Bar */
+        .brand-header {
+            margin: -15mm -12mm 20px -12mm;
+            background-color: #ff6600; /* Djoser Orange */
+            color: #ffffff;
+            padding: 20px 15mm;
+            display: block;
+        }
+
+        .brand-header h1 {
+            margin: 0;
+            font-size: 22pt;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .brand-header .subtitle {
+            font-size: 12pt;
+            margin-top: 3px;
+            font-weight: bold;
+            color: #fff4eb;
+        }
+
+        .intro-box {
+            background-color: #f4f7f6;
+            border-left: 5px solid #009999; /* Teal accent */
+            padding: 15px;
+            margin-bottom: 25px;
+            font-size: 10.5pt;
+        }
+
+        /* Grid-like layouts using table structure for WeasyPrint compatibility */
+        .photo-layout-table {
+            display: table;
+            width: 100%;
+            margin-bottom: 25px;
+            page-break-inside: avoid;
+        }
+
+        .photo-layout-row {
+            display: table-row;
+        }
+
+        .photo-layout-cell {
+            display: table-cell;
+            width: 50%;
+            padding: 5px;
+            vertical-align: top;
+        }
+
+        .brochure-image {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+            border-radius: 4px;
+            border: 1px solid #e0e0e0;
+        }
+
+        .image-caption {
+            font-size: 8.5pt;
+            color: #666666;
+            margin-top: 3px;
+            font-style: italic;
+        }
+
+        /* Day schedule styling */
+        .day-block {
+            margin-bottom: 20px;
+            page-break-inside: avoid;
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-top: 3px solid #ff6600;
+            border-radius: 4px;
+            padding: 12px 15px;
+        }
+
+        .day-title-row {
+            margin-bottom: 8px;
+            border-bottom: 1px solid #edf2f7;
+            padding-bottom: 5px;
+        }
+
+        .day-number {
+            background-color: #ff6600;
+            color: white;
+            font-weight: bold;
+            padding: 2px 8px;
+            border-radius: 3px;
+            font-size: 10pt;
+            margin-right: 8px;
+            display: inline-block;
+        }
+
+        .day-date-dest {
+            font-weight: bold;
+            color: #009999;
+            font-size: 11pt;
+            display: inline-block;
+        }
+
+        .day-hotel {
+            float: right;
+            font-size: 9pt;
+            color: #718096;
+            background: #edf2f7;
+            padding: 1px 6px;
+            border-radius: 3px;
+            font-weight: bold;
+        }
+
+        .day-activity-title {
+            font-weight: bold;
+            color: #2d3748;
+            margin: 5px 0;
+            font-size: 10.5pt;
+        }
+
+        .section-divider {
+            background-color: #009999;
+            color: white;
+            padding: 6px 12px;
+            font-weight: bold;
+            text-transform: uppercase;
+            font-size: 11pt;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            border-radius: 3px;
+            page-break-after: avoid;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="brand-header">
+        <h1>Sri Lanka &amp; Malediven</h1>
+        <div class="subtitle">24-daagse actieve en culturele rondreis langs sfeervolle locaties</div>
+    </div>
+
+    <div class="intro-box">
+        Ontdek het échte Sri Lanka en de Malediven in de herkenbare, actieve en individuele Djoser-stijl! Tijdens deze veelzijdige reis combineren we de indrukwekkende Cultuurdriehoek en ongerepte oostkuststranden met spectaculaire jungletochten in Kitulgala en wilde safari's in Udawalawe. We sluiten af op een idyllisch lokaal eiland in de Malediven. Met sfeervolle vaste accommodaties en de vrijheid om uw eigen dag in te delen.
+    </div>
+
+    <!-- IMAGES BLOCK 1 -->
+    <div class="photo-layout-table">
+        <div class="photo-layout-row">
+            <div class="photo-layout-cell">
+                <img class="brochure-image" src="https://images.unsplash.com/photo-1586861635167-e5223aadc9fe?w=600&auto=format&fit=crop" alt="Sigiriya Lion Rock">
+                <div class="image-caption">De iconische Leeuwenrots van Sigiriya verrijst uit de jungle.</div>
+            </div>
+            <div class="photo-layout-cell">
+                <img class="brochure-image" src="https://images.unsplash.com/photo-1546708973-b339540b5162?w=600&auto=format&fit=crop" alt="Sri Lanka Elephant">
+                <div class="image-caption">Wilde Aziatische olifanten van dichtbij observeren in Udawalawe.</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="section-divider">Deel 1: Cultuursteden &amp; Stranden van Nilaveli</div>
+
+    <div class="day-block">
+        <div class="day-title-row">
+            <span class="day-number">Dag 1</span>
+            <div class="day-date-dest">06 juli: Aankomst Colombo &mdash; Sigiriya</div>
+            <span class="day-hotel">Palmyra Nature Resort</span>
+        </div>
+        <div class="day-activity-title">Welkom in de tropen</div>
+        <div>Na de vluchten vanuit Düsseldorf via Dubai landt u vroeg in de ochtend in Colombo. Onze eigen minibus brengt u rechtstreeks naar het sfeervolle Palmyra Nature Resort in Sigiriya. Rust lekker uit aan het zwembad of maak alvast een wandeling in het groen.</div>
+    </div>
+
+    <div class="day-block">
+        <div class="day-title-row">
+            <span class="day-number">Dag 2</span>
+            <div class="day-date-dest">07 juli: Sigiriya (Leeuwenrots)</div>
+            <span class="day-hotel">Palmyra Nature Resort</span>
+        </div>
+        <div class="day-activity-title">Beklimming van de werelderfgoedrots</div>
+        <div>Vandaag beklimmen we vroeg in de ochtend de wereldberoemde Leeuwenrots. Bewonder onderweg de kleurrijke fresco's van de wolkenmeisjes en geniet bovenop van een onvergetelijk 360-graden uitzicht over de boomtoppen.</div>
+    </div>
+
+    <div class="day-block">
+        <div class="day-title-row">
+            <span class="day-number">Dag 3</span>
+            <div class="day-date-dest">08 juli: Sigiriya (Pidurangala &amp; Minneriya)</div>
+            <span class="day-hotel">Palmyra Nature Resort</span>
+        </div>
+        <div class="day-activity-title">Uitzichten en wilde olifanten</div>
+        <div>Voor de liefhebbers is er een vroege klim naar de Pidurangala-rots voor een perfect zicht óp de Leeuwenrots. In de middag stappen we over op open jeeps voor een spectaculaire safari op zoek naar kuddes wilde olifanten.</div>
+    </div>
+
+    <div class="day-block">
+        <div class="day-title-row">
+            <span class="day-number">Dag 4</span>
+            <div class="day-date-dest">09 juli: Sigiriya &mdash; Polonnaruwa</div>
+            <span class="day-hotel">Kithmi Resort</span>
+        </div>
+        <div class="day-activity-title">Fietsen door de oude koningsstad</div>
+        <div>We reizen door naar Polonnaruwa, waar we de indrukwekkende historische tempels, stoepa's en de uit de rotsen gehouwen Boeddhabeelden van Gal Vihara uitstekend op de fiets kunnen verkennen.</div>
+    </div>
+
+    <div class="day-block">
+        <div class="day-title-row">
+            <span class="day-number">Dag 5 - 7</span>
+            <div class="day-date-dest">10 - 12 juli: Polonnaruwa &mdash; Nilaveli Beach</div>
+            <span class="day-hotel">The Beach Lovers Nilaveli</span>
+        </div>
+        <div class="day-activity-title">Strandpret, Pigeon Island &amp; Trincomalee</div>
+        <div>We verhuizen naar de parelwitte stranden aan de oostkust. Drie heerlijke dagen om te ontspannen. We maken een boottocht naar het beschermde Pigeon Island om te snorkelen met zeeschildpadden en rifhaaien, en bezoeken de kleurrijke hindoetempel Koneswaram.</div>
+    </div>
+
+    <!-- IMAGES BLOCK 2 -->
+    <div class="photo-layout-table">
+        <div class="photo-layout-row">
+            <div class="photo-layout-cell">
+                <img class="brochure-image" src="https://images.unsplash.com/photo-1543731068-7e0f5beff43a?w=600&auto=format&fit=crop" alt="Train Ride Sri Lanka">
+                <div class="image-caption">De schilderachtige treinrit door de glooiende theevelden.</div>
+            </div>
+            <div class="photo-layout-cell">
+                <img class="brochure-image" src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600&auto=format&fit=crop" alt="Maldives Island">
+                <div class="image-caption">Paradijselijke afsluiting op het azuurblauwe Thulusdhoo.</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="day-block">
+        <div class="day-title-row">
+            <span class="day-number">Dag 8 - 9</span>
+            <div class="day-date-dest">13 - 14 juli: Nilaveli &mdash; Anuradhapura</div>
+            <span class="day-hotel">Monaara Leisure</span>
+        </div>
+        <div class="day-activity-title">De bakermat van het boeddhisme</div>
+        <div>We reizen naar de oudste koningsstad Anuradhapura. Bewonder de reusachtige witte stoepa's en breng een bezoek aan de heilige Jaya Sri Maha Bodhi-boom, een spirituele ervaring.</div>
+    </div>
+
+    <div class="section-divider">Deel 2: Het Groene Heuvelland, Actie &amp; Natuur</div>
+
+    <div class="day-block">
+        <div class="day-title-row">
+            <span class="day-number">Dag 10</span>
+            <div class="day-date-dest">15 juli: Anuradhapura &mdash; Kandy</div>
+            <span class="day-hotel">French Garden Kandy</span>
+        </div>
+        <div class="day-activity-title">Tempel van de Tand</div>
+        <div>In Kandy, gelegen in de heuvels, wonen we 's avonds de indrukwekkende Puja-ceremonie bij in de beroemde Tempel van de Tand, omringd door rituele trommels en wierook.</div>
+    </div>
+
+    <div class="day-block">
+        <div class="day-title-row">
+            <span class="day-number">Dag 11 - 12</span>
+            <div class="day-date-dest">16 - 17 juli: Kandy &mdash; Kitulgala</div>
+            <span class="day-hotel">Leon Hilltop Resort</span>
+        </div>
+        <div class="day-activity-title">Actie in de jungle: Raften en canyoning</div>
+        <div>Kitulgala is de actie-hoofdstad! We gaan spectaculair wildwaterraften en hiken door het dichte regenwoud naar verborgen watervallen en natuurlijke rotspoelen om in te zwemmen.</div>
+    </div>
+
+    <div class="day-block">
+        <div class="day-title-row">
+            <span class="day-number">Dag 13</span>
+            <div class="day-date-dest">18 juli: Kitulgala &mdash; Nuwara Eliya</div>
+            <span class="day-hotel">Travellers Nest Inn</span>
+        </div>
+        <div class="day-activity-title">Little England &amp; Theeplantages</div>
+        <div>We stijgen naar het koelere Nuwara Eliya. We wandelen langs koloniale gebouwen en bezoeken een actieve theefabriek om te zien hoe echte Ceylon-thee wordt verwerkt.</div>
+    </div>
+
+    <div class="day-block">
+        <div class="day-title-row">
+            <span class="day-number">Dag 14 - 15</span>
+            <div class="day-date-dest">19 - 20 juli: Nuwara Eliya &mdash; Ella</div>
+            <span class="day-hotel">Wild Resort Ella</span>
+        </div>
+        <div class="day-activity-title">De iconische treinrit &amp; Nine Arch Bridge</div>
+        <div>Stap aan boord van de trein naar Ella voor een van de mooiste treinritten ter wereld. In Ella wandelen we naar de legendarische Nine Arch Bridge en beklimmen we Little Adam's Peak.</div>
+    </div>
+
+    <div class="day-block">
+        <div class="day-title-row">
+            <span class="day-number">Dag 16 - 18</span>
+            <div class="day-date-dest">21 - 23 juli: Ella &mdash; Udawalawe National Park</div>
+            <span class="day-hotel">Max Safari Villa</span>
+        </div>
+        <div class="day-activity-title">Op zoek naar wildlifesafari's</div>
+        <div>In de zuidelijke vlaktes maken we een geweldige jeepsafari op zoek naar de honderden olifanten van Udawalawe. Ook bezoeken we het Elephant Transit Home, waar jonge weesolifantjes liefdevol worden opgevangen.</div>
+    </div>
+
+    <div class="section-divider">Deel 3: Tropische Afsluiting Malediven</div>
+
+    <div class="day-block">
+        <div class="day-title-row">
+            <span class="day-number">Dag 19 - 24</span>
+            <div class="day-date-dest">24 - 29 juli: Vlucht naar Malé &mdash; Thulusdhoo</div>
+            <span class="day-hotel">Met House</span>
+        </div>
+        <div class="day-activity-title">Eilandleven op een paradijselijk lokaal eiland</div>
+        <div>We vliegen van Colombo naar Malé en varen per speedboot naar Thulusdhoo. Geniet vijf dagen lang van hagelwitte zandbanken, snorkelen met dolfijnen en schildpadden, of ga surfen op wereldklasse golven. Op 29 juli vliegen we via Dubai weer comfortabel terug naar Düsseldorf.</div>
+    </div>
+
+</body>
+</html>
